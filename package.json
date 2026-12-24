@@ -1,0 +1,28 @@
+{
+  "name": "cicd-git-actions",
+  "version": "1.0.0",
+  "description": "CI/CD Demo with GitHub Acitons",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": "24.x"
+  },
+  "license": "ISC",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/app.test.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.13.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
+
