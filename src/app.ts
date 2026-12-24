@@ -17,3 +17,5 @@ app.get('/api/health', (_request, response) => {
     status: 'ok',
   });
 });
+
+export default app;
