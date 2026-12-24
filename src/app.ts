@@ -7,7 +7,7 @@ app.get('/', (_request, response) => {
 
   response.type('html').send(`
     <h1>CI/CD with Github Actions</h1>
-    <p>The application is running.</p>
+    <p>The application is running and this is a simple demo.</p>
     <p>Version ${version}</p>
   `);
 });
