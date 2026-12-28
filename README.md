@@ -190,3 +190,18 @@ is connected to the correct Render account.
 Check the Render auto-deploy setting. It must be set to wait
 **After CI Checks Pass**, not **On Commit**. In GitHub, verify that `Verify` is
 the exact name of the workflow job used by the ruleset or status check.
+
+
+
+# Use `render.com` to host your website
+
+### Setting
+
+Source -> github repo
+Branch -> main
+Build Command -> npm ci && npm run build
+Git credentials -> provide yours
+
+Auto-Deploy -> After CI checks pass
+Health check path -> /api/health
+
